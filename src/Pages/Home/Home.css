@@ -1,0 +1,40 @@
+.hero{
+    position: relative;
+}
+.hero_banner{
+    width: 100%;
+    mask-image: linear-gradient(to right,transparent,black 75%);
+    -weblit-mask-image: linear-gradient(to right,transparent,black 75%)
+}
+
+.hero_btn{
+    padding-left: 6%;
+    display: flex;
+    margin-bottom: 50px;
+    gap: 10px;
+}
+.hero_btn .btn img{
+    width: 25px;
+}
+.hero_btn .btn{
+    display: inline-flex;
+    margin-top: 3px;
+    align-items: center;
+    padding: 8px 20px;
+    text-align: center;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: 600;
+
+}
+.hero_btn .info-btn{
+    color: #fff;
+
+    background: #6d6d6eb3 ;
+}
+.hero_btn .btn:hover{
+    background: #ffffffbf;
+}
+.hero_btn .info-btn:hover{
+    background: #6d6d6e66;
+}

@@ -1,0 +1,59 @@
+.navbar{
+    width: 100%;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    font-size: 14px;
+    padding: 10px ;
+    color: #e5e5e5;
+    background-image: linear-gradient(180deg, rgba(0,0,0,0.7) 20%, transparent);
+    z-index: 1;
+}
+.logo-img{
+    
+    padding: 0px 8px 0px 8px;
+   
+}
+.navbar ul{
+    gap: 20px;
+    display: flex;
+    font-size: 16px;
+    margin-right: 5rem;
+    list-style: none;
+}
+.information{
+    margin-right: 2rem;
+}
+.navbar-right{
+    display: flex;
+    gap: 4px;
+
+}
+.navbar-right  img{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+.navbar-profil{
+    display: flex;
+    gap: 4px;
+    position: relative;
+}
+.navbar-profil .dropdown{
+    padding: 18px 22px ;
+    position: absolute;
+    width: max-content;
+    right: 0;
+    top: 100%;
+    text-decoration: underline;
+    background: #191919;
+    display: none;
+}
+.navbar-profil .dropdown p{
+    font-size: 13px;
+    cursor: pointer;
+}
+.navbar-profil:hover .dropdown{
+    display: block;
+}
